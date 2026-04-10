@@ -37,12 +37,5 @@ Creo firmemente en la mejora continua, por lo que actualmente estoy profundizand
 
 Estoy abierto a oportunidades de colaboración, pasantías o simplemente a charlar sobre tecnología.
 
-- **LinkedIn:** [Tu Perfil de LinkedIn](https://www.linkedin.com/in/julioviche/)
+- **LinkedIn:** [julioviche](https://www.linkedin.com/in/julioviche/)
 - **Email:** [jvichecastillo@gmail.com](mailto:jvichecastillo@gmail.com)
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JulioViche&show_icons=true&theme=radical" alt="Estadísticas de GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JulioViche&layout=compact&theme=radical" alt="Lenguajes más usados" />
-</p>
